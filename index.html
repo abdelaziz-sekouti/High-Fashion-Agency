@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Fashion Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-serif font-bold">Agency</h1>
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="profiles.html"
+                            class="text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                        <a href="profiles.html"
+                            class="text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                        <a href="about.html" class="text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                        <a href="contact.html"
+                            class="text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="container mx-auto px-6 py-4 space-y-3">
+                <a href="profiles.html"
+                    class="block text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                <a href="about.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                <a href="contact.html"
+                    class="block text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gray-100">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1920&h=1080&fit=crop&crop=center"
+                alt="Hero" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/20"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h2 class="text-5xl md:text-7xl font-serif font-bold mb-6">High Fashion Agency</h2>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 font-light">Representing exceptional talent in the
+                global fashion industry</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="profiles.html"
+                    class="inline-block bg-white text-black px-8 py-3 text-sm font-medium hover:bg-gray-100 transition-colors">View
+                    Women</a>
+                <a href="profiles.html"
+                    class="inline-block bg-transparent border border-white text-white px-8 py-3 text-sm font-medium hover:bg-white hover:text-black transition-colors">View
+                    Men</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Profiles -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold mb-4">Featured Talent</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">Discover our exceptional roster of models and talent</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Profile Card 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cHJvZmlsZSUyMHBob3RvfGVufDB8fDB8fHww"
+                            alt="Model"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h4 class="text-lg font-medium">Emma Williams</h4>
+                        <p class="text-sm text-gray-600">Women | 5'11" | 32-24-34</p>
+                    </div>
+                </div>
+
+                <!-- Profile Card 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=600&fit=crop&crop=center"
+                            alt="Model"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h4 class="text-lg font-medium">James Chen</h4>
+                        <p class="text-sm text-gray-600">Men | 6'1" | 40-32-42</p>
+                    </div>
+                </div>
+
+                <!-- Profile Card 3 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden bg-gray-100 aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=600&fit=crop&crop=center"
+                            alt="Model"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <h4 class="text-lg font-medium">Sophia Martinez</h4>
+                        <p class="text-sm text-gray-600">Women | 5'9" | 34-25-35</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="profiles.html"
+                    class="inline-block bg-black text-white px-8 py-3 text-sm font-medium hover:bg-gray-800 transition-colors">View
+                    All Profiles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold mb-4">Categories</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">Explore our diverse talent categories</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative overflow-hidden bg-gray-100 aspect-[16/9] group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&h=450&fit=crop&crop=center"
+                        alt="Women"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <h4 class="text-3xl font-serif font-bold mb-2">Women</h4>
+                            <p class="text-lg">24 Models</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden bg-gray-100 aspect-[16/9] group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800&h=450&fit=crop&crop=center"
+                        alt="Men"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <h4 class="text-3xl font-serif font-bold mb-2">Men</h4>
+                            <p class="text-lg">18 Models</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-serif font-bold mb-2">Agency</h3>
+                    <p class="text-gray-400 text-sm">High Fashion Representation</p>
+                </div>
+
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                    <a href="get-scouted.html" class="text-gray-400 hover:text-white transition-colors">Get Scouted</a>
+                </div>
+
+                <div class="text-gray-400 text-sm">
+                    <p>&copy; 2024 High Fashion Agency. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

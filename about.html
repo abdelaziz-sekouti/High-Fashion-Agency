@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - High Fashion Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-serif font-bold">
+                        <a href="index.html">Agency</a>
+                    </h1>
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                        <a href="about.html" class="text-sm font-medium text-black">About</a>
+                        <a href="contact.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="container mx-auto px-6 py-4 space-y-3">
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                <a href="about.html" class="block text-sm font-medium text-black">About</a>
+                <a href="contact.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gray-100">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1920&h=600&fit=crop&crop=center" alt="About Hero" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h2 class="text-5xl md:text-6xl font-serif font-bold">About</h2>
+        </div>
+    </section>
+
+    <!-- Agency Story -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h3 class="text-4xl font-serif font-bold mb-6">Our Story</h3>
+                    <div class="space-y-4 text-gray-600 leading-relaxed">
+                        <p>Founded in 2010, High Fashion Agency has established itself as a premier representation agency in the global fashion industry. We pride ourselves on discovering and nurturing exceptional talent that shapes the future of fashion.</p>
+                        <p>Our roster represents diversity, creativity, and excellence across editorial, runway, and commercial platforms. We work with the world's most prestigious fashion houses, publications, and brands.</p>
+                        <p>With offices in New York, Paris, and Milan, we provide our talent with global opportunities while maintaining personalized management and career development.</p>
+                    </div>
+                </div>
+                <div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=750&fit=crop&crop=center" alt="Agency Office" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold mb-4">Our Philosophy</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">We believe in representing talent with integrity, vision, and dedication</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-medium mb-3">Passion</h4>
+                    <p class="text-gray-600">We are deeply passionate about fashion and committed to the success of our talent</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-medium mb-3">Excellence</h4>
+                    <p class="text-gray-600">We maintain the highest standards in talent representation and career management</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-medium mb-3">Innovation</h4>
+                    <p class="text-gray-600">We embrace new trends and technologies to keep our talent ahead of the curve</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold mb-4">Leadership Team</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">Meet the experienced professionals behind our success</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <div class="aspect-square bg-gray-100 rounded-full overflow-hidden mb-6 max-w-xs mx-auto">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=center" alt="Team Member" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-medium mb-2">Sarah Mitchell</h4>
+                    <p class="text-gray-600 mb-2">Founder & CEO</p>
+                    <p class="text-sm text-gray-500">20+ years in fashion industry</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="aspect-square bg-gray-100 rounded-full overflow-hidden mb-6 max-w-xs mx-auto">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=center" alt="Team Member" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-medium mb-2">Marcus Chen</h4>
+                    <p class="text-gray-600 mb-2">Creative Director</p>
+                    <p class="text-sm text-gray-500">Former Vogue editor</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="aspect-square bg-gray-100 rounded-full overflow-hidden mb-6 max-w-xs mx-auto">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=center" alt="Team Member" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-medium mb-2">Elena Rodriguez</h4>
+                    <p class="text-gray-600 mb-2">Head of Scouting</p>
+                    <p class="text-sm text-gray-500">Global talent development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-20 bg-black text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-serif font-bold mb-2">42</div>
+                    <div class="text-gray-400">Models Represented</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-serif font-bold mb-2">15</div>
+                    <div class="text-gray-400">Years in Business</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-serif font-bold mb-2">3</div>
+                    <div class="text-gray-400">Global Offices</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-serif font-bold mb-2">200+</div>
+                    <div class="text-gray-400">Campaigns This Year</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-serif font-bold mb-2">Agency</h3>
+                    <p class="text-gray-400 text-sm">High Fashion Representation</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                    <a href="get-scouted.html" class="text-gray-400 hover:text-white transition-colors">Get Scouted</a>
+                </div>
+                
+                <div class="text-gray-400 text-sm">
+                    <p>&copy; 2024 High Fashion Agency. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

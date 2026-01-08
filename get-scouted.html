@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Scouted - High Fashion Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-serif font-bold">
+                        <a href="index.html">Agency</a>
+                    </h1>
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                        <a href="about.html" class="text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                        <a href="contact.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="container mx-auto px-6 py-4 space-y-3">
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                <a href="about.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                <a href="contact.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gray-100">
+            <img src="https://images.unsplash.com/photo-1534423298188-3e2f6c119d2c?w=1920&h=600&fit=crop&crop=center" alt="Get Scouted Hero" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h2 class="text-5xl md:text-6xl font-serif font-bold mb-4">Get Scouted</h2>
+            <p class="text-xl max-w-2xl mx-auto">Join our roster of exceptional talent</p>
+        </div>
+    </section>
+
+    <!-- Submission Form -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl font-serif font-bold mb-4">Submit Your Portfolio</h3>
+                    <p class="text-gray-600 max-w-2xl mx-auto">We're always looking for new talent. If you believe you have what it takes to join our agency, we'd love to review your submission.</p>
+                </div>
+                
+                <form id="scouted-form" class="space-y-8">
+                    <!-- Personal Information -->
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h4 class="text-xl font-medium mb-6">Personal Information</h4>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="first-name" class="block text-sm font-medium mb-2">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="First name">
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-sm font-medium mb-2">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="Last name">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium mb-2">Email *</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="your@email.com">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium mb-2">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="+1 (555) 123-4567">
+                            </div>
+                            <div>
+                                <label for="age" class="block text-sm font-medium mb-2">Age *</label>
+                                <input type="number" id="age" name="age" min="14" max="35" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="18">
+                            </div>
+                            <div>
+                                <label for="category" class="block text-sm font-medium mb-2">Category *</label>
+                                <select id="category" name="category" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors">
+                                    <option value="">Select category</option>
+                                    <option value="women">Women</option>
+                                    <option value="men">Men</option>
+                                    <option value="plus-size">Plus Size</option>
+                                    <option value="fitness">Fitness</option>
+                                    <option value="parts">Parts Model</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Physical Measurements -->
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h4 class="text-xl font-medium mb-6">Physical Measurements</h4>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                            <div>
+                                <label for="height" class="block text-sm font-medium mb-2">Height *</label>
+                                <input type="text" id="height" name="height" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="5'11&quot;">
+                            </div>
+                            <div>
+                                <label for="bust" class="block text-sm font-medium mb-2">Bust/Chest *</label>
+                                <input type="text" id="bust" name="bust" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="34&quot;">
+                            </div>
+                            <div>
+                                <label for="waist" class="block text-sm font-medium mb-2">Waist *</label>
+                                <input type="text" id="waist" name="waist" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="24&quot;">
+                            </div>
+                            <div>
+                                <label for="hips" class="block text-sm font-medium mb-2">Hips *</label>
+                                <input type="text" id="hips" name="hips" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="34&quot;">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6 mt-6">
+                            <div>
+                                <label for="shoe-size" class="block text-sm font-medium mb-2">Shoe Size *</label>
+                                <input type="text" id="shoe-size" name="shoe-size" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="9 US">
+                            </div>
+                            <div>
+                                <label for="dress-size" class="block text-sm font-medium mb-2">Dress/Suit Size *</label>
+                                <input type="text" id="dress-size" name="dress-size" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="4 US">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience -->
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h4 class="text-xl font-medium mb-6">Experience</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <label for="experience" class="block text-sm font-medium mb-2">Modeling Experience *</label>
+                                <select id="experience" name="experience" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors">
+                                    <option value="">Select experience level</option>
+                                    <option value="none">No Experience</option>
+                                    <option value="beginner">Beginner (0-1 year)</option>
+                                    <option value="intermediate">Intermediate (1-3 years)</option>
+                                    <option value="experienced">Experienced (3+ years)</option>
+                                    <option value="professional">Professional (5+ years)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="bio" class="block text-sm font-medium mb-2">Tell us about yourself *</label>
+                                <textarea id="bio" name="bio" rows="4" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors resize-none" placeholder="Share your background, goals, and what makes you unique..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Upload -->
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h4 class="text-xl font-medium mb-6">Portfolio</h4>
+                        <div class="space-y-6">
+                            <div>
+                                <label for="portfolio-link" class="block text-sm font-medium mb-2">Portfolio Link</label>
+                                <input type="url" id="portfolio-link" name="portfolio-link" class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="https://yourportfolio.com">
+                                <p class="text-sm text-gray-500 mt-1">Optional: Link to your online portfolio or social media</p>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Upload Photos *</label>
+                                <div class="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center hover:border-gray-400 transition-colors">
+                                    <svg class="w-12 h-12 mx-auto mb-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                    </svg>
+                                    <p class="text-gray-600 mb-2">Drop your photos here or click to browse</p>
+                                    <p class="text-sm text-gray-500">Please upload 3-5 photos including headshots and full body shots</p>
+                                    <input type="file" id="photo-upload" name="photo-upload" multiple accept="image/*" class="hidden">
+                                    <button type="button" onclick="document.getElementById('photo-upload').click()" class="mt-4 px-4 py-2 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-colors">
+                                        Select Photos
+                                    </button>
+                                </div>
+                                <div id="uploaded-files" class="mt-4 space-y-2"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Terms and Submit -->
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <input type="checkbox" id="terms" name="terms" required class="mt-1 mr-3">
+                            <label for="terms" class="text-sm text-gray-600">
+                                I agree to the terms and conditions and understand that submission does not guarantee representation. I confirm that all information provided is accurate and that I have the right to submit these photos.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-black text-white py-4 px-6 font-medium hover:bg-gray-800 transition-colors text-lg">
+                            Submit Application
+                        </button>
+                    </div>
+                </form>
+                
+                <div id="form-message" class="mt-8 hidden">
+                    <div class="p-6 rounded-lg"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-serif font-bold mb-2">Agency</h3>
+                    <p class="text-gray-400 text-sm">High Fashion Representation</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                    <a href="get-scouted.html" class="text-gray-400 hover:text-white transition-colors">Get Scouted</a>
+                </div>
+                
+                <div class="text-gray-400 text-sm">
+                    <p>&copy; 2024 High Fashion Agency. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/scouted.js"></script>
+</body>
+</html>

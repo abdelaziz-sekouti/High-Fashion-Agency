@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - High Fashion Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-serif font-bold">
+                        <a href="index.html">Agency</a>
+                    </h1>
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                        <a href="profiles.html" class="text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                        <a href="about.html" class="text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                        <a href="contact.html" class="text-sm font-medium text-black">Contact</a>
+                    </div>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="container mx-auto px-6 py-4 space-y-3">
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Women</a>
+                <a href="profiles.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">Men</a>
+                <a href="about.html" class="block text-sm font-medium hover:text-gray-600 transition-colors">About</a>
+                <a href="contact.html" class="block text-sm font-medium text-black">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gray-100">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1920&h=600&fit=crop&crop=center" alt="Contact Hero" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h2 class="text-5xl md:text-6xl font-serif font-bold">Contact</h2>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-3xl font-serif font-bold mb-6">Get in Touch</h3>
+                    <p class="text-gray-600 mb-8">Whether you're looking to book talent, submit your portfolio, or learn more about our agency, we'd love to hear from you.</p>
+                    
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium mb-2">Name *</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="Your full name">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium mb-2">Email *</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors" placeholder="your@email.com">
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-sm font-medium mb-2">Subject *</label>
+                            <select id="subject" name="subject" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors">
+                                <option value="">Select a subject</option>
+                                <option value="bookings">Bookings</option>
+                                <option value="submissions">Model Submissions</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="press">Press & Media</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium mb-2">Message *</label>
+                            <textarea id="message" name="message" rows="6" required class="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors resize-none" placeholder="Tell us more about your inquiry..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-black text-white py-3 px-6 font-medium hover:bg-gray-800 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                    
+                    <div id="form-message" class="mt-4 hidden">
+                        <div class="p-4 rounded-lg"></div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div>
+                    <h3 class="text-3xl font-serif font-bold mb-6">Contact Information</h3>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-lg font-medium mb-4">Headquarters</h4>
+                            <div class="space-y-2 text-gray-600">
+                                <p>123 Fashion Avenue</p>
+                                <p>New York, NY 10018</p>
+                                <p>United States</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-medium mb-4">Contact Details</h4>
+                            <div class="space-y-2 text-gray-600">
+                                <p><strong>Main:</strong> +1 (212) 555-0123</p>
+                                <p><strong>Bookings:</strong> +1 (212) 555-0124</p>
+                                <p><strong>Email:</strong> info@highfashionagency.com</p>
+                                <p><strong>Bookings:</strong> bookings@highfashionagency.com</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-medium mb-4">Office Hours</h4>
+                            <div class="space-y-2 text-gray-600">
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM EST</p>
+                                <p>Saturday: 10:00 AM - 4:00 PM EST</p>
+                                <p>Sunday: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-medium mb-4">Global Offices</h4>
+                            <div class="space-y-4 text-gray-600">
+                                <div>
+                                    <p class="font-medium text-black">Paris</p>
+                                    <p>45 Rue du Faubourg Saint-Honoré</p>
+                                    <p>75008 Paris, France</p>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-black">Milan</p>
+                                    <p>Via Montenapoleone 21</p>
+                                    <p>20121 Milan, Italy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-serif font-bold mb-4">Visit Our Office</h3>
+                <p class="text-gray-600">Located in the heart of Manhattan's Fashion District</p>
+            </div>
+            
+            <div class="aspect-video bg-gray-200 rounded-lg overflow-hidden">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095919355!2d-73.99401868459418!3d40.74844097933024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635959046922!5m2!1sen!2sus"
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    class="w-full h-full">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-serif font-bold mb-2">Agency</h3>
+                    <p class="text-gray-400 text-sm">High Fashion Representation</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                    <a href="get-scouted.html" class="text-gray-400 hover:text-white transition-colors">Get Scouted</a>
+                </div>
+                
+                <div class="text-gray-400 text-sm">
+                    <p>&copy; 2024 High Fashion Agency. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/contact.js"></script>
+</body>
+</html>
